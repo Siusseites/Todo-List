@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Todo List</title>
+    <link href="todo-list.css" rel="stylesheet">
+  </head>
+  <body>
+    <div class="todo-list">
+      <div class="todolist-card">
+        <div class="greeting js-greeting">
+          <h1>Good Moring</h1>
+          <h3>22 November 2025</h3>
+        </div>
+
+        <div class="container-interaction">
+          <h2>Your To Do</h2>
+          <div class="interaction">
+            <input class="add-task-input js-add-task-input" placeholder="Add new task" type="text">
+            <select id="color-select" class="importancy-selector  js-importancy-selector">
+              <option value="">Choose the importancy</option>
+              <option value="1">🟢 Not important</option>
+              <option value="2">🟡 Fairly important</option>
+              <option value="3">🔴 Very important</option>
+            </select>
+            <button class="add-todo-button js-add-todo-button">+</button>
+          </div>
+        </div>
+        <div class="todos js-todos">
+         
+        </div>
+      </div>
+    </div>
+  </body>
+  <script type="module" src="todo-list.js"></script>
+</html>
